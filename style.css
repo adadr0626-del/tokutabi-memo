@@ -24,3 +24,5 @@ th{background:#eef6fb}
 .articles a.title{font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
 footer{background:#083b5c;color:#cfe8f7;text-align:center;padding:26px 16px;font-size:13px}
 ul{padding-left:20px}
+.hero-img{width:100%;height:auto;border-radius:14px;margin:16px 0 4px;display:block}
+.art-img{width:100%;height:auto;border-radius:12px;margin:12px 0;display:block}
