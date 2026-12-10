@@ -26,3 +26,13 @@ footer{background:#083b5c;color:#cfe8f7;text-align:center;padding:26px 16px;font
 ul{padding-left:20px}
 .hero-img{width:100%;height:auto;border-radius:14px;margin:16px 0 4px;display:block}
 .art-img{width:100%;height:auto;border-radius:12px;margin:12px 0;display:block}
+.cta-box{background:linear-gradient(120deg,#083b5c,#0b6fa4);border:2px solid var(--acc2);border-radius:14px;padding:24px;text-align:center;color:#fff;margin:0 0 22px;box-shadow:0 4px 16px rgba(8,59,92,.25)}
+.cta-lead{font-weight:700;font-size:17px;line-height:1.6;margin:0 0 14px;color:#fff}
+.cta-btn{display:inline-block;background:var(--acc2);color:#402a00;font-weight:800;font-size:17px;text-decoration:none;padding:14px 30px;border-radius:999px;margin:6px 6px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.cta-btn.sub{background:#fff;color:#083b5c}
+.cta-note{font-size:12px;color:#cfe8f7;margin:12px 0 0;line-height:1.6}
+table.cmp td:first-child{font-weight:700;background:#f4f9fc;white-space:nowrap}
+.next-read{background:#eef6fb;border:1px solid var(--line);border-radius:14px;padding:18px 24px;margin:0 0 20px}
+.next-read h2{font-size:19px;margin:0 0 8px}
+.next-read ul{margin:0}
+.next-read li{margin:5px 0}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adadr0626-del.github.io/tokutabi-memo/sitemap.xml
